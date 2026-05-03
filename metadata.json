@@ -1,0 +1,8 @@
+{
+  "name": "Cloud AI & Local LM Studio",
+  "description": "تطبيق دردشة متطور يدعم الذكاء الاصطناعي السحابي المجاني (Gemini) والاتصال المحلي (LM Studio).",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
